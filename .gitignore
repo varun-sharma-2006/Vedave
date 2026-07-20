@@ -1,0 +1,45 @@
+# ==========================
+# Vedave Git Ignore
+# ==========================
+
+# Node Modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Environment Files
+.env
+.env.local
+
+# Build
+dist/
+build/
+
+# Coverage
+coverage/
+
+# VS Code
+.vscode/settings.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Package Locks (optional)
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Database Backups
+*.sql
+*.bak
+
+# Python Cache
+__pycache__/
+*.pyc
